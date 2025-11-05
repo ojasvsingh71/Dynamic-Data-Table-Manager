@@ -1,0 +1,11 @@
+name,email,age,role,department,location
+Michael Scott,michael@example.com,45,Manager,Management,Scranton
+Dwight Schrute,dwight@example.com,38,Salesman,Sales,Scranton
+Jim Halpert,jim@example.com,32,Salesman,Sales,Scranton
+Pam Beesly,pam@example.com,30,Receptionist,Reception,Scranton
+Ryan Howard,ryan@example.com,25,Temp,Administration,Scranton
+Angela Martin,angela@example.com,35,Accountant,Accounting,Scranton
+Kevin Malone,kevin@example.com,40,Accountant,Accounting,Scranton
+Oscar Martinez,oscar@example.com,37,Accountant,Accounting,Scranton
+Stanley Hudson,stanley@example.com,50,Salesman,Sales,Scranton
+Phyllis Vance,phyllis@example.com,52,Salesman,Sales,Scranton
